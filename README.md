@@ -1,12 +1,11 @@
 <div align="center">
 <!-- Visitor Counter -->
-Show Image
-
+<img src="https://komarev.com/ghpvc/?username=ShaikZebaThaseen7&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 <!-- Wave GIF -->
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"/>
+<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40px" alt="wave"/>
+<h1>Hi, I'm Shaik Zeba Thaseen</h1>
 <!-- Animated Typing -->
-Show Image
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=AI+%26+ML+Student+%F0%9F%A4%96;Python+%7C+ML+%7C+Web+Dev+Enthusiast;Building+Projects+%26+Learning+Every+Day+%F0%9F%9A%80" alt="Typing SVG"/>
 </div>
 
 🙋‍♀️ About Me
@@ -58,7 +57,6 @@ Show Image
 Show Image
 Show Image
 Show Image
-
 Show Image
 Show Image
 Show Image
@@ -67,22 +65,21 @@ Show Image
 📊 GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ShaikZebaThaseen7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaikZebaThaseen7&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ShaikZebaThaseen7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="180" alt="GitHub Stats"/>
+&nbsp;&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaikZebaThaseen7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Top Languages"/>
 </div>
 <div align="center">
-Show Image
-
+<img src="https://streak-stats.demolab.com?user=ShaikZebaThaseen7&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" height="180"/>
 </div>
 
 🏆 GitHub Trophies
 
 <div align="center">
-Show Image
-
+<img src="https://github-profile-trophy.vercel.app/?username=ShaikZebaThaseen7&theme=onedark&no-frame=true&margin-w=10&column=7" alt="GitHub Trophies"/>
 </div>
 
-🌐 Connect With Me
+🌐 Let's Connect
 
 <div align="center">
 Show Image
@@ -93,6 +90,6 @@ Show Image
 <div align="center">
 ✨ "Code is not just syntax — it's a way of thinking."
 
-💜 Thanks for stopping by! Let's build something amazing together.
+💜 Thanks for stopping by! Feel free to explore my repositories and let's build something amazing together.
 
 </div>
